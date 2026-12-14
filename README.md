@@ -1,12 +1,17 @@
+:::writing{variant="document" id="62741"}
 # FeFET-NeuroSim-Guide
 
-> From FeFET conductance measurements to hardware-aware neural network training.
+> Exploring ferroelectric device research through AI-assisted learning and scientific computing with Codex.
 
-**Simulator:** MLP NeuroSim V3.0 · **Dataset:** MNIST · **Status:** Initial educational guide
+**AI Assistant:** OpenAI Codex · **Simulator:** MLP NeuroSim V3.0 · **Dataset:** MNIST · **Status:** Ongoing Research & Learning
 
-A practical, platform-independent guide to FeFET synaptic characterization, device parameter extraction, and hardware-aware neural network simulation using NeuroSim.
+This project documents my exploration of ferroelectric devices, neuromorphic computing, and hardware-aware neural network simulation through AI-assisted learning with OpenAI Codex.
 
-This is an independent educational guide, not a new simulator or an official NeuroSim repository. It explains how to connect device-level conductance measurements (or published device parameters) to a neural network simulation. The example workflow uses MLP NeuroSim V3.0 and MNIST.
+The goal is to explore how AI coding assistants can support scientific research, from understanding device physics and analyzing experimental data to interpreting open-source code, extracting device parameters, and performing neural network simulations.
+
+Rather than developing a new simulator, this repository serves as an open research and learning record, sharing practical methodologies, technical insights, and lessons learned along the way.
+
+I hope this project provides a useful reference for researchers and students interested in ferroelectric devices, emerging memory technologies, neuromorphic computing, and AI-assisted scientific research.
 
 ## Contents
 
