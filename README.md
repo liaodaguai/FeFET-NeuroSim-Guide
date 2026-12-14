@@ -20,7 +20,8 @@ I hope this project provides a useful reference for researchers and students int
 - [NeuroSim configuration](#4-configure-neurosim)
 - [Running and validating a simulation](#5-run-and-validate)
 - [Interpreting the results](#6-interpret-results-responsibly)
-- [References](#7-further-reading)
+- [NeuroSim simulation results](#7-neurosim-simulation-results)
+- [References](#8-further-reading)
 
 ## 1. Overview
 
@@ -217,7 +218,29 @@ A larger memory window or a higher conductance ratio does not by itself guarante
 
 Report whether accuracy is from hardware-aware training, inference with fixed weights, or an ideal software baseline. Keep these scenarios separate. Distinguish a single-run accuracy curve from statistics across independent runs. Energy, latency and area estimates require additional physical-model calibration and are outside the scope of this introductory guide.
 
-## 7. Further reading
+## 7. NeuroSim Simulation Results
+
+### 7.1 Comparison of Five FeFET Device Configurations
+
+![Five FeFET device configurations](assets/FeFET_five_device_accuracy.png)
+
+[CSV data](assets/FeFET_five_device_accuracy.csv) | [SVG figure](assets/FeFET_five_device_accuracy.svg)
+
+### 7.2 Park et al. (2025)
+
+![Park 2025 simulation results](assets/Park2025_16CPU_accuracy.png)
+
+[CSV data](assets/Park2025_16CPU_accuracy.csv) | [SVG figure](assets/Park2025_16CPU_accuracy.svg)
+
+### 7.3 Park et al. (2026)
+
+![Park 2026 simulation results](assets/Park2026_REF_FST_accuracy.png)
+
+[CSV data](assets/Park2026_REF_FST_accuracy.csv) | [SVG figure](assets/Park2026_REF_FST_accuracy.svg)
+
+> These preliminary simulation results were obtained using published FeFET device parameters and MLP NeuroSim V3.0 with the assistance of OpenAI Codex. These are single-run simulations, not measurements of my own fabricated FeFETs or strict reproductions of the original publications. Some device-model inputs and noise settings are assumptions; the nonlinearity mapping for the 2025 parameter sets has not been fully validated.
+
+## 8. Further reading
 
 - Q. Zheng et al., "Synaptic Weight Cell Enabled by Ferroelectric FETs With Gate Side Charge Injection," *IEEE Electron Device Letters* (2025). [DOI](https://doi.org/10.1109/LED.2025.3566673)
 - J. Park et al., "Grain size engineering via a Hf0.5Zr0.5O2 seed layer for FeFET memory and synaptic devices," *Nanoscale* (2025). [DOI](https://doi.org/10.1039/D4NR05381H)
