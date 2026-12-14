@@ -1,4 +1,3 @@
-:::writing{variant="document" id="62741"}
 # FeFET-NeuroSim-Guide
 
 > Exploring ferroelectric device research through AI-assisted learning and scientific computing with Codex.
